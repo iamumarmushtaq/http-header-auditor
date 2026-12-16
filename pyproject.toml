@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "http-header-auditor"
+version = "0.1.0"
+description = "Grade HTTP response headers for CSP, HSTS, framing and other hardening rules."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["http-headers", "content-security-policy", "hsts", "web-security", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/http-header-auditor"
+
+[project.scripts]
+http-header-auditor = "http_header_auditor:main"
+
+[tool.setuptools]
+py-modules = ["http_header_auditor"]
